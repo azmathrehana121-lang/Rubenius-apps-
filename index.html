@@ -40,3 +40,97 @@ h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.08;letter-spacing:-.03em;fon
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;padding-bottom:80px}
 .card{display:flex;flex-direction:column;gap:12px;min-height:210px;padding:24px;background:var(--surface);border:1px solid var(--line);border-radius:22px;transition:border-color .2s,transform .2s}
 .card:hover{border-color:var(--green);transform:translateY(-3px)}
+.card:focus-visible,.btn:focus-visible,nav a:focus-visible{outline:3px solid var(--green);outline-offset:3px}
+.num{color:var(--green);font-size:.82rem;font-weight:600;letter-spacing:.06em}
+.card h2{font-size:1.35rem;letter-spacing:-.02em;margin:0;font-weight:600}
+.card p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
+.go{font-weight:600;font-size:.9rem;color:var(--green)}
+footer{border-top:1px solid var(--line);padding:36px 0 44px;color:var(--muted);font-size:.85rem}
+footer .row{display:flex;flex-wrap:wrap;gap:20px;justify-content:space-between;align-items:flex-start}
+footer p{margin:0 0 8px;max-width:62ch}
+.social{display:flex;gap:18px}
+.social a:hover{color:var(--green)}
+@media (max-width:700px){nav a:not(.btn){display:none}.hero{padding:70px 0 56px}.btn{padding:14px 24px}}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="https://redsxp.com/" target="_blank" rel="noopener noreferrer">REDS</a>
+  <nav>
+    <a href="https://redsxp.com/solutions" target="_blank" rel="noopener noreferrer">Explore</a>
+    <a href="https://redsxp.com/work" target="_blank" rel="noopener noreferrer">Work</a>
+    <a href="https://redsxp.com/about-us" target="_blank" rel="noopener noreferrer">Company</a>
+    <a class="btn" href="https://redsxp.com/contact" target="_blank" rel="noopener noreferrer">Contact Us</a>
+  </nav>
+</header>
+
+<div class="wrap">
+  <section class="hero">
+    <h1>Brand equity, experienced.</h1>
+    <p class="lead">REDSxP™ designs spaces that help people understand, believe, and remember what the brand stands for.</p>
+    <div class="actions">
+      <a class="btn" href="https://redsxp.com/contact" target="_blank" rel="noopener noreferrer">Start a project</a>
+      <a class="btn grey" href="https://redsxp.com/solutions" target="_blank" rel="noopener noreferrer">Explore solutions</a>
+    </div>
+  </section>
+
+  <p class="label">Rubenius apps</p>
+  <main class="grid">
+    <a class="card" href="https://control-center-zone04.vercel.app/preview" target="_blank" rel="noopener noreferrer">
+      <span class="num">01 / Display</span><h2>Control center preview</h2>
+      <p>Preview screen showing the live state of the control center.</p><span class="go">Open app ↗</span>
+    </a>
+    <a class="card" href="https://control-center-zone04.vercel.app/control-center" target="_blank" rel="noopener noreferrer">
+      <span class="num">02 / Control</span><h2>Control center</h2>
+      <p>The control panel used to manage and operate the experience.</p><span class="go">Open app ↗</span>
+    </a>
+    <a class="card" href="https://heygen-live-avatar-rubenious-chatbo.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <span class="num">03 / AI</span><h2>Live avatar video agent</h2>
+      <p>Talk to a lifelike AI avatar that answers from your documents.</p><span class="go">Open app ↗</span>
+    </a>
+    <a class="card" href="https://rubenius-orb-chat-bot-1buv.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <span class="num">04 / AI</span><h2>Orb chatbot</h2>
+      <p>A conversational AI assistant with an animated orb interface.</p><span class="go">Open app ↗</span>
+    </a>
+    <a class="card" href="https://tangible-interaction-table.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <span class="num">05 / Touch</span><h2>Tangible interaction table</h2>
+      <p>Interactive table experience controlled by touch and physical objects.</p><span class="go">Open app ↗</span>
+    </a>
+    <a class="card" href="https://mindmap-interactive-timeline-redsxp.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <span class="num">06 / Story</span><h2>Mind map timeline</h2>
+      <p>An interactive timeline presented as an explorable mind map.</p><span class="go">Open app ↗</span>
+    </a>
+    <a class="card" href="https://rubenius-drive-the-interactive-3-d.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <span class="num">07 / 3D</span><h2>Rubenius Drive</h2>
+      <p>An interactive 3D experience you can steer and explore.</p><span class="go">Open app ↗</span>
+    </a>
+    <a class="card" href="https://rfid-experience-gallery.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <span class="num">08 / Sensing</span><h2>RFID experience gallery</h2>
+      <p>A gallery experience that reacts to RFID tags and objects.</p><span class="go">Open app ↗</span>
+    </a>
+    <a class="card" href="https://discussion-board-pink.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <span class="num">09 / Social</span><h2>Discussion board</h2>
+      <p>A shared board for posting ideas and joining the conversation.</p><span class="go">Open app ↗</span>
+    </a>
+    <a class="card" href="https://light-sensors.vercel.app/" target="_blank" rel="noopener noreferrer">
+      <span class="num">10 / Sensing</span><h2>Light sensors</h2>
+      <p>An interactive experience that responds to light sensor input.</p><span class="go">Open app ↗</span>
+    </a>
+  </main>
+
+  <footer>
+    <div class="row">
+      <div>
+        <p>REDSxP™ is a proprietary methodology by Rubenius.</p>
+        <p>© Copyright Rubenius LLP</p>
+      </div>
+      <div class="social">
+        <a href="https://www.linkedin.com/company/redsxp/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://www.youtube.com/@Redsxp" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://www.instagram.com/_redsxp/" target="_blank" rel="noopener noreferrer">Instagram</a>
+      </div>
+    </div>
+  </footer>
+</div>
+</body>
+</html>
