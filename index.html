@@ -2,12 +2,14 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Rubenius Apps</title>
-<meta name="claude:search" content="A launcher page with ten cards linking to interactive web apps: an AI video avatar chatbot, an orb chatbot, a control center and its preview shown side by side, a tangible interaction table, a mind map timeline, an interactive 3D drive, an RFID experience gallery, a discussion board and a light sensors app. Each card opens its app in a new tab. Also known as an app hub or project portfolio.">
+<title>REDS × Rubenius Apps</title>
+<meta name="claude:search" content="A dark charcoal launcher page with a green glow and faint grid, styled like the REDSxP website, with ten numbered cards linking to interactive experience apps: a control center and its preview, an AI video avatar, an orb chatbot, a tangible interaction table, a mind map timeline, a 3D drive, an RFID gallery, a discussion board and light sensors. Each card opens in a new tab. Also known as an app hub or portfolio.">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Orbitron:wght@700;800&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#0b1020; --surface:#151c3a; --ink:#eef2ff; --muted:#a3afd4; --line:#2a3566; --accent:#8fb0ff;
+  --bg:#1a1a1a; --surface:#222222; --ink:#ffffff; --muted:#a3a3a3; --line:#333333; --green:#1fdf64;
   color-scheme: dark;
   box-sizing:border-box;
   padding-top:env(safe-area-inset-top,0px);
@@ -15,64 +17,26 @@
 }
 *{box-sizing:border-box}
 html{scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:radial-gradient(900px 520px at 12% -8%,rgba(98,70,234,.38),transparent 70%),radial-gradient(800px 520px at 100% 6%,rgba(14,165,200,.28),transparent 70%),var(--bg);background-attachment:fixed;color:var(--ink);font-family:"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;line-height:1.5}
-main{max-width:1040px;margin:0 auto;padding:48px 20px 64px}
-h1{font-size:clamp(1.8rem,4vw,2.6rem);margin:0 0 32px;letter-spacing:-.02em}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:18px}
-.card{display:flex;flex-direction:column;gap:10px;min-height:170px;padding:22px;background:var(--surface);border:1px solid var(--line);border-radius:14px;color:inherit;text-decoration:none}
-.card:hover{border-color:var(--accent);box-shadow:0 8px 28px rgba(98,120,255,.25)}
-.card:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.icon{font-size:1.8rem}
-.card h2{font-size:1.1rem;margin:0}
-.card p{margin:0;color:var(--muted);font-size:.95rem;flex:1}
-.open{color:var(--accent);font-weight:600;font-size:.9rem}
-</style>
-</head>
-<body>
-<main>
-  <h1>Rubenius apps</h1>
-  <div class="grid">
-    <a class="card" href="https://heygen-live-avatar-rubenious-chatbo.vercel.app/" target="_blank" rel="noopener noreferrer">
-      <span class="icon">🧑‍💻</span><h2>Live avatar video agent</h2>
-      <p>Talk to a lifelike AI avatar that answers from your documents.</p><span class="open">Open app</span>
-    </a>
-    <a class="card" href="https://rubenius-orb-chat-bot-1buv.vercel.app/" target="_blank" rel="noopener noreferrer">
-      <span class="icon">🔮</span><h2>Orb chatbot</h2>
-      <p>A conversational AI assistant with an animated orb interface.</p><span class="open">Open app</span>
-    </a>
-    <a class="card" style="order:-2" href="https://control-center-zone04.vercel.app/preview" target="_blank" rel="noopener noreferrer">
-      <span class="icon">🖥️</span><h2>Control center preview</h2>
-      <p>Preview screen showing the live state of the control center.</p><span class="open">Open app</span>
-    </a>
-    <a class="card" href="https://tangible-interaction-table.vercel.app/" target="_blank" rel="noopener noreferrer">
-      <span class="icon">🖐️</span><h2>Tangible interaction table</h2>
-      <p>Interactive table experience controlled by touch and physical objects.</p><span class="open">Open app</span>
-    </a>
-    <a class="card" href="https://mindmap-interactive-timeline-redsxp.vercel.app/" target="_blank" rel="noopener noreferrer">
-      <span class="icon">🧠</span><h2>Mind map timeline</h2>
-      <p>An interactive timeline presented as an explorable mind map.</p><span class="open">Open app</span>
-    </a>
-    <a class="card" href="https://rubenius-drive-the-interactive-3-d.vercel.app/" target="_blank" rel="noopener noreferrer">
-      <span class="icon">🚗</span><h2>Rubenius Drive</h2>
-      <p>An interactive 3D experience you can steer and explore.</p><span class="open">Open app</span>
-    </a>
-    <a class="card" href="https://rfid-experience-gallery.vercel.app/" target="_blank" rel="noopener noreferrer">
-      <span class="icon">📡</span><h2>RFID experience gallery</h2>
-      <p>A gallery experience that reacts to RFID tags and objects.</p><span class="open">Open app</span>
-    </a>
-    <a class="card" style="order:-1" href="https://control-center-zone04.vercel.app/control-center" target="_blank" rel="noopener noreferrer">
-      <span class="icon">🎛️</span><h2>Control center</h2>
-      <p>The control panel used to manage and operate the experience.</p><span class="open">Open app</span>
-    </a>
-    <a class="card" href="https://discussion-board-pink.vercel.app/" target="_blank" rel="noopener noreferrer">
-      <span class="icon">💬</span><h2>Discussion board</h2>
-      <p>A shared board for posting ideas and joining the conversation.</p><span class="open">Open app</span>
-    </a>
-    <a class="card" href="https://light-sensors.vercel.app/" target="_blank" rel="noopener noreferrer">
-      <span class="icon">💡</span><h2>Light sensors</h2>
-      <p>An interactive experience that responds to light sensor input.</p><span class="open">Open app</span>
-    </a>
-  </div>
-</main>
-</body>
-</html>
+body{margin:0;color:var(--ink);font-family:Inter,"Segoe UI",system-ui,-apple-system,Helvetica,Arial,sans-serif;line-height:1.5;
+  background:radial-gradient(620px 420px at 50% 300px,rgba(31,223,100,.2),transparent 72%),radial-gradient(520px 420px at 92% 360px,rgba(31,223,100,.1),transparent 72%),linear-gradient(rgba(120,255,170,.05) 1px,transparent 1px) 0 0/48px 48px,linear-gradient(90deg,rgba(120,255,170,.05) 1px,transparent 1px) 0 0/48px 48px,var(--bg);
+  background-repeat:no-repeat,no-repeat,repeat,repeat,no-repeat}
+a{color:inherit;text-decoration:none}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 24px;border-bottom:1px solid rgba(31,223,100,.18)}
+.logo{font-family:Orbitron,Inter,sans-serif;font-weight:800;font-size:1.9rem;letter-spacing:.04em;color:var(--green);line-height:1}
+nav{display:flex;align-items:center;gap:30px;font-weight:500;font-size:.98rem}
+nav a:hover{color:var(--green)}
+.btn{display:inline-block;padding:16px 32px;border-radius:999px;font-weight:500;font-size:1.05rem;background:#fff;color:#111}
+.btn:hover{background:#e6e6e6}
+.btn.grey{background:#444;color:#fff}
+.btn.grey:hover{background:#555}
+nav a.btn{padding:14px 26px;font-size:.98rem;color:#111}
+nav a.btn:hover{color:#111}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.hero{text-align:center;padding:110px 0 80px}
+h1{font-size:clamp(2.4rem,6vw,4.2rem);line-height:1.08;letter-spacing:-.03em;font-weight:600;margin:0 0 18px}
+.lead{color:var(--muted);font-size:clamp(1.05rem,2.2vw,1.55rem);line-height:1.4;max-width:30em;margin:0 auto 36px;font-weight:500}
+.actions{display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+.label{color:var(--green);font-size:.82rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;margin:0 0 18px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;padding-bottom:80px}
+.card{display:flex;flex-direction:column;gap:12px;min-height:210px;padding:24px;background:var(--surface);border:1px solid var(--line);border-radius:22px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:var(--green);transform:translateY(-3px)}
